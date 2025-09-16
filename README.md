@@ -1,16 +1,32 @@
 # ble_scanning
 
-A new Flutter project.
+📱 BLE Scanner App (Flutter + Android)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project is a Bluetooth Low Energy (BLE) scanner built with Flutter and GetX for state management.
+It demonstrates how to integrate foreground services, permissions handling, and BLE scanning in a Flutter Android app.
 
-A few resources to get you started if this is your first Flutter project:
+🔹 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Start and stop BLE foreground scanning service
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Request and manage Bluetooth & location permissions
+
+Display nearby BLE devices with details (Name, ID, RSSI, Status)
+
+Highlight nearest device dynamically
+
+Show BLE scanning status via notification
+
+Simple and clean UI with GetX state management
+
+🔹 Tech Stack
+
+Flutter (UI + logic)
+
+GetX (state management + dependency injection)
+
+Kotlin Service (foreground service integration for BLE scanning)
+
+Flutter Local Notifications (for ongoing scan status)
